@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ======================================== navbar ======================================= */
+.gofood-navbar {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.brand-text {
+  font-weight: bold;
+  font-size: 1.7rem;
+  color: #ff4d00 !important;
+  letter-spacing: 1px;
+}
+
+.nav-links .nav-link {
+  margin-left: 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: #ffffff !important;
+}
+
+.nav-links .nav-link:hover {
+  color: #ff4d00 !important;
+  transform: translateY(-2px);
+}
+
+/* ===============================cards================================================ */
+
+.cards {
+  display: flex;
+  gap: 40px;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px; 
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card-img-top,
+.card img {
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 1px solid #ccc;
+}
+
+.card-title {
+  font-weight: 600;
+  text-align: center;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.add-to-cart-btn {
+  display: block;
+  margin: 20px auto 0 auto;
+  padding: 10px 20px;
+}
+
+
+.qty {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+  padding-left: 5px;
+}
+
+.qty p{
+
+    color: black;
+    font-size: 20px;
+
+
+}
+
+.qty select {
+  padding: 8px 18px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #e7c0f1;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+  cursor: pointer;
+}
+
+.qty select:focus {
+  border-color: #ff4d00;
+  box-shadow: 0 0 4px rgba(255, 77, 0, 0.5);
+}
+
+.qty option {
+  background-color: #fff;
+  color: #000;
+}
+
+
+/* ======================================= footer ==================================== */
+
+.gofood-footer {
+  background-color: #1a1a1a;
+  color: #f4f4f4;
+  padding: 40px 20px 10px;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #e8a426;
+}
+
+.footer-section .logo {
+  font-size: 28px;
+  color: #e8a426;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section li {
+  margin: 8px 0;
+}
+
+.footer-section a {
+  color: #f4f4f4;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section a:hover {
+  color:#e8a426;
+}
+
+.social-icons a {
+  font-size: 20px;
+  color: #f4f4f4;
+  margin-right: 15px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #e8a426;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+}
